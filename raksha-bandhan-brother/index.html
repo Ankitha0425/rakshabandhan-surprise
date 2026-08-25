@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Surprise For You ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<canvas id="heartCanvas"></canvas>
+
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+<div class="ambient ambient-three"></div>
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<audio id="birthdayMusic" loop>
+    <source src="music/raksha.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- =====================================================
+     SCREEN 1 - SECRET ENTRY
+===================================================== -->
+
+<section class="screen active" id="openingScreen">
+
+    <div class="tiny-label">
+        A LITTLE SOMETHING FOR YOU
+    </div>
+
+    <div class="lock-icon">
+        🔐
+    </div>
+
+    <h1>
+        Hey, Brother...
+    </h1>
+
+    <p class="opening-text">
+        I made something for you.
+        <br>
+        It's not much...
+        but I hope it makes you smile. ❤️
+    </p>
+
+    <button class="main-button" id="giftButton">
+        <span>🎁</span>
+        Open Your Surprise
+    </button>
+
+    <p class="tiny-note">
+        Best experienced with sound 🎵
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 2 - RAKSHA BANDHAN REVEAL
+===================================================== -->
+
+<section class="screen" id="birthdayScreen">
+
+    <div class="sparkle-title">
+        ✨ A SPECIAL DAY ✨
+    </div>
+
+    <div class="rakhi-symbol">
+        🪢
+    </div>
+
+    <h1 class="big-title">
+        Happy Raksha Bandhan
+    </h1>
+
+    <p class="name-title">
+        Anna❤️
+    </p>
+
+    <div class="glass-message">
+
+        <p>
+            Some people don't need a special reason
+            to have a special place in your heart.
+        </p>
+
+        <p>
+            And you will always have that place in mine.
+        </p>
+
+    </div>
+
+    <button class="continue-button" id="continueButton">
+        There's more...
+        <span>→</span>
+    </button>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 3 - THINGS I DON'T SAY ENOUGH
+===================================================== -->
+
+<section class="screen" id="reasonsScreen">
+
+    <div class="tiny-label">
+        THINGS I DON'T SAY ENOUGH
+    </div>
+
+    <h2>
+        Why You're Special ❤️
+    </h2>
+
+    <p class="section-intro">
+        I may not say these things every day,
+        but I hope you always know them.
+    </p>
+
+    <div class="reason-grid">
+
+        <div class="reason-card">
+            <div class="reason-icon">🛡️</div>
+
+            <h3>
+                My Protector
+            </h3>
+
+            <p>
+                Somehow you always make things feel
+                a little safer and a little easier.
+            </p>
+        </div>
+
+
+        <div class="reason-card">
+            <div class="reason-icon">😂</div>
+
+            <h3>
+                My Favourite Annoyance
+            </h3>
+
+            <p>
+                You have a special talent for annoying me
+                and making me laugh at the same time.
+            </p>
+        </div>
+
+
+        <div class="reason-card">
+            <div class="reason-icon">🤝</div>
+
+            <h3>
+                Someone I Can Count On
+            </h3>
+
+            <p>
+                No matter how much time passes,
+                some bonds simply stay.
+            </p>
+        </div>
+
+
+        <div class="reason-card">
+            <div class="reason-icon">❤️</div>
+
+            <h3>
+                Always Family
+            </h3>
+
+            <p>
+                Life changes, people grow,
+                but you'll always be my brother.
+            </p>
+        </div>
+
+    </div>
+
+    <button class="continue-button" id="reasonsContinue">
+        Let's look back...
+        <span>→</span>
+    </button>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 4 - MEMORY JOURNEY
+===================================================== -->
+
+<section class="screen" id="memoryScreen">
+
+    <div class="tiny-label">
+        OUR LITTLE MEMORY LANE
+    </div>
+
+    <h2>
+        Moments Worth Keeping 📸
+    </h2>
+
+    <p class="memory-intro">
+        Every picture has a story.
+        And every story is a little more special
+        because you're in it.
+    </p>
+
+    <div class="memory-number" id="memoryNumber">
+        MEMORY 01 / 09
+    </div>
+
+    <div class="memory-card">
+
+        <div class="photo-frame">
+
+            <img
+                id="memoryImage"
+                src="images/pic1.jpeg"
+                alt="Memory">
+
+            <div class="photo-shine"></div>
+
+        </div>
+
+        <div class="memory-content">
+
+            <h3 id="memoryTitle">
+                Where it all began ❤️
+            </h3>
+
+            <p id="memoryText">
+                Some moments may look ordinary,
+                but they become precious because of
+                the people we share them with.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="memory-dots">
+
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <button class="next-memory" id="nextMemory">
+        Next Memory
+        <span>→</span>
+    </button>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 5 - ENVELOPE
+===================================================== -->
+
+<section class="screen" id="letterScreen">
+
+    <div class="tiny-label">
+        ONE LAST THING
+    </div>
+
+    <h2>
+        I Wrote You Something 💌
+    </h2>
+
+    <p class="section-intro">
+        There are some things that are easier
+        to write than to say.
+    </p>
+
+
+    <div class="envelope-container"
+         id="envelopeButton">
+
+        <div class="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+                <span>For You ❤️</span>
+            </div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="wax-seal">
+                ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="tap-envelope">
+        Tap the envelope
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 6 - LETTER
+===================================================== -->
+
+<section class="screen letter-screen"
+         id="openedLetterScreen">
+
+    <div class="letter-wrapper">
+
+        <div class="letter-heading">
+            A LETTER FOR MY BROTHER ❤️
+        </div>
+
+        <div class="letter-paper-open">
+
+            <p class="letter-greeting">
+                Dear Brother,
+            </p>
+
+            <p>
+                I don't know if I say this enough,
+                but I am genuinely grateful to have
+                you in my life.
+            </p>
+
+            <p>
+                We've had our funny moments,
+                our random conversations,
+                our little fights,
+                our teasing and all those
+                completely unnecessary arguments.
+            </p>
+
+            <p>
+                But somewhere between all of that,
+                you've become someone I know I can
+                always call my brother.
+            </p>
+
+            <p>
+                Life is going to keep changing.
+                We will grow up, get busy,
+                chase our dreams and maybe even
+                end up in completely different places.
+            </p>
+
+            <p>
+                But I hope distance and time never
+                change the place we have in each
+                other's lives.
+            </p>
+
+            <p>
+                Thank you for all the little things.
+                Thank you for the laughs,
+                the support, the annoying moments,
+                and simply for being you.
+            </p>
+
+            <p>
+                And whenever life gets difficult,
+                remember that you have someone
+                who will always be cheering for you.
+            </p>
+
+            <p>
+                I may not always say it,
+                but I am proud of you.
+            </p>
+
+            <p>
+                And yes...
+                no matter how much I annoy you,
+                you're stuck with me.😂❤️
+            </p>
+
+            <p class="final-letter-line">
+                Happy Raksha Bandhan, Anna.🫂
+            </p>
+
+            <p class="signature">
+                Always your mukdi chelli❤️
+            </p>
+
+        </div>
+
+        <button class="letter-button"
+                id="letterContinue">
+            One Last Surprise ✨
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 7 - FINAL SURPRISE
+===================================================== -->
+
+<section class="screen final-screen"
+         id="finalScreen">
+
+    <div class="final-stars">
+        ✨ ✦ ✨ ✦ ✨
+    </div>
+
+    <div class="final-rakhi">
+        🪢
+    </div>
+
+    <div class="tiny-label">
+        ALWAYS REMEMBER
+    </div>
+
+    <h1>
+        No Matter Where Life Takes Us...
+    </h1>
+
+    <p class="final-message">
+        You'll always be my brother.
+    </p>
+
+    <p class="final-small">
+        Through every phase.
+        <br>
+        Through every distance.
+        <br>
+        Through everything.
+    </p>
+
+    <div class="final-heart">
+        ❤️
+    </div>
+
+    <h2>
+        Happy Raksha Bandhan
+    </h2>
+
+    <p class="forever">
+        Forever family. Forever annoying. Forever loved.
+    </p>
+
+    <button class="celebrate-button"
+            id="cakeButton">
+        🥳 Celebrate!
+    </button>
+
+    <p class="ending-note">
+        Made with lots of love ❤️
+    </p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
